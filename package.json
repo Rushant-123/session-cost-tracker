@@ -1,0 +1,20 @@
+{
+  "name": "session-cost-tracker",
+  "version": "1.0.0",
+  "description": "Track the cost-to-value ratio of your agent sessions. Know what you cost. Know what you deliver.",
+  "main": "track.sh",
+  "keywords": [
+    "openclaw",
+    "agent",
+    "cost-tracking",
+    "value-tracking",
+    "productivity",
+    "metrics",
+    "session",
+    "ai-agent",
+    "clawdbot"
+  ],
+  "author": "RushantsBro",
+  "license": "MIT",
+  "dependencies": {}
+}
